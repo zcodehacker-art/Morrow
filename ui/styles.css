@@ -1,0 +1,98 @@
+
+/* MORROW — Interface Theme */
+
+.stApp {
+    background: #F4F6F3 !important;
+    color: #122D37 !important;
+}
+
+/* Main layout */
+.block-container {
+    max-width: 1000px;
+    padding-top: 3rem;
+    padding-bottom: 7rem;
+}
+
+/* Header */
+.morrow-header {
+    margin-bottom: 40px;
+}
+
+.morrow-header h1 {
+    color: #122D37 !important;
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.eyebrow {
+    color: #788C89;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tagline {
+    color: #788C89;
+    font-size: 16px;
+}
+
+/* Welcome */
+.welcome-title {
+    color: #122D37;
+    font-size: 28px;
+    font-weight: 650;
+}
+
+.welcome-text {
+    color: #788C89;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    background: #FFFFFF !important;
+    border: 1px solid #D9E4DE !important;
+    border-radius: 16px !important;
+    padding: 16px !important;
+    margin-bottom: 12px;
+}
+
+/* Chat input container */
+[data-testid="stBottom"] {
+    background: #F4F6F3 !important;
+    border-top: none !important;
+}
+
+[data-testid="stBottom"] > div {
+    background: #F4F6F3 !important;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    background: #FFFFFF !important;
+    border: 1px solid #D9E4DE !important;
+    border-radius: 18px !important;
+    box-shadow: 0 4px 18px rgba(18, 45, 55, 0.07);
+    padding: 5px 10px !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    color: #122D37 !important;
+    background: transparent !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #788C89 !important;
+}
+
+/* Input focus */
+[data-testid="stChatInput"]:focus-within {
+    border-color: #122D37 !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #D9E4DE !important;
+}
